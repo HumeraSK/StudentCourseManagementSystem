@@ -20,7 +20,7 @@ public class TestDBServlet extends HttpServlet {
             Connection con = DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/student_course_db", 
                 "root", "humera"); // change to your DB name & password
-            response.getWriter().println("✅ Database connected successfully!");
+            response.getWriter().println(" Database connected successfully!");
             con.close();
         } catch (Exception e) {
             response.getWriter().println("❌ Error: " + e.getMessage());
