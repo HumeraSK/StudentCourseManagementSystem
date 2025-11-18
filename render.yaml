@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: student-course-management
+    env: docker
+    plan: free
+    repo: https://github.com/HumeraSK/student-course-management
+    buildCommand: ""
+    startCommand: ""
+    dockerfilePath: ./server/Dockerfile
